@@ -1,0 +1,22 @@
+.card{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    justify-content: center;
+    padding: 10px;
+}
+    img{
+        width: 200px;
+    }
+    .img-cont{
+        position: relative; 
+        width: 100%;
+}
+.sale{
+    color: white;
+    background-color: green;
+    position: absolute;
+    top: -15px;
+    right: 50px;
+}
